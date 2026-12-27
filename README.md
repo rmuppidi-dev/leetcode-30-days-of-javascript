@@ -10,3 +10,8 @@ Goal: 1 problem per day to reinforce core JS fundamentals (closures, promises, a
 - [ ] Day 2: [2620. Counter](./01-closures/2620-counter.js)
 - [ ] Day 3: [2704. To Be Or Not To Be](./01-closures/2704-to-be-or-not-to-be.js)
 - [ ] Day 4: [2665. Counter II](./01-closures/2665-counter-ii.js)
+
+### Basic Array Transformations
+- [ ] Day 5: [2635. Apply Transform Over Each Element in Array](./02-array-transformations/2635-apply-transform-over-each-element-in-array.js)
+- [ ] Day 6: [2634. Filter Elements from Array](./02-array-transformations/2634-filter-elements-from-array.js)
+- [ ] Day 7: [2626. Array Reduce Transformation](./02-array-transformations/2626-array-reduce-transformation.js)
