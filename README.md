@@ -15,3 +15,7 @@ Goal: 1 problem per day to reinforce core JS fundamentals (closures, promises, a
 - [ ] Day 5: [2635. Apply Transform Over Each Element in Array](./02-array-transformations/2635-apply-transform-over-each-element-in-array.js)
 - [ ] Day 6: [2634. Filter Elements from Array](./02-array-transformations/2634-filter-elements-from-array.js)
 - [ ] Day 7: [2626. Array Reduce Transformation](./02-array-transformations/2626-array-reduce-transformation.js)
+
+### Function Transformations
+- [ ] Day 8: [2629. Function Composition](./03-function-transformations/2629-function-composition.js)
+- [ ] Day 9: [2703. Return Length of Arguments Passed](./03-function-transformations/2703-return-length-of-arguments-passed.js)
