@@ -19,3 +19,4 @@ Goal: 1 problem per day to reinforce core JS fundamentals (closures, promises, a
 ### Function Transformations
 - [ ] Day 8: [2629. Function Composition](./03-function-transformations/2629-function-composition.js)
 - [ ] Day 9: [2703. Return Length of Arguments Passed](./03-function-transformations/2703-return-length-of-arguments-passed.js)
+- [ ] Day 9: [2703. Allow One Function Call](./03-function-transformations/2666-allow-one-function-call.js)
